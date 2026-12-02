@@ -1,9 +1,22 @@
-# 💻 Tech Stack:
-![Vue.js](https://img.shields.io/badge/vue.js-%2335495e.svg?style=for-the-badge&logo=vuedotjs&logoColor=%234FC08D) ![Express.js](https://img.shields.io/badge/express.js-%23404d59.svg?style=for-the-badge&logo=express&logoColor=%2361DAFB) ![Expo](https://img.shields.io/badge/expo-1C1E24?style=for-the-badge&logo=expo&logoColor=#D04A37) ![Next JS](https://img.shields.io/badge/Next-black?style=for-the-badge&logo=next.js&logoColor=white)
-# 📊 GitHub Stats:
-![](https://github-readme-stats-russssls-projects.vercel.app/api?username=russssl&theme=dark&show=prs_merged&show_icons=true&icon_color=2d8c4e&rank_icon=percentile)<br/>
-![](https://streak-stats.demolab.com?user=russssl&theme=vision-friendly-dark&exclude_days=Sun%2CSat&card_width=300&ring=7A64EB&currStreakLabel=7A64EB&excludeDaysLabel=7A64EB&sideLabels=7A64EB&sideNums=7A64EB&stroke=000000)<br/>
+<p align="center">
+  <img src="assets/header.svg" width="860" alt="russssl">
+</p>
 
----
-[![](https://visitcount.itsvg.in/api?id=russssl&icon=0&color=0)](https://visitcount.itsvg.in)
+<p align="center">
+  <a href="https://github.com/russssl/moneyger"><img src="assets/moneyger.svg" width="49%" alt="moneyger: personal finance tracker"></a>
+  <a href="https://github.com/russssl/vpn-port-controller"><img src="assets/vpn-port-controller.svg" width="49%" alt="vpn-port-controller: keeps a VPN's forwarded port in sync"></a>
+  <a href="https://github.com/russssl/arch-postinstall"><img src="assets/arch-postinstall.svg" width="49%" alt="arch-postinstall: my setup script for fresh installs"></a>
+  <a href="https://github.com/russssl/file_organizer"><img src="assets/file_organizer.svg" width="49%" alt="file_organizer: sorts files based on a config"></a>
+</p>
 
+<p align="center">
+  <img src="assets/life.svg" width="860" alt="my contribution graph playing Conway's Game of Life">
+</p>
+
+<p align="center">
+  <sub>also contributed to</sub><br>
+  <a href="https://github.com/backslash-app/backslash/pulls?q=is%3Apr+author%3Arussssl+is%3Amerged">backslash</a> &nbsp;·&nbsp;
+  <a href="https://github.com/usebruno/bruno/pulls?q=is%3Apr+author%3Arussssl+is%3Amerged">bruno</a> &nbsp;·&nbsp;
+  <a href="https://github.com/analogdotnow/Analog/pulls?q=is%3Apr+author%3Arussssl+is%3Amerged">Analog</a> &nbsp;·&nbsp;
+  <a href="https://github.com/JohnnWi/homelab-project/pulls?q=is%3Apr+author%3Arussssl+is%3Amerged">homelab-project</a>
+</p>
